@@ -26,42 +26,6 @@
 </div>
 </details>
 
----  
-<details>
-<summary> Week2 </summary>
-<div markdown="1">   
- 
-</div>
-</details>    
-
----  
-
-<details>
-<summary> Week3 </summary>
-<div markdown="1">
- 
-</div>
-</details>    
-
----  
-
-<details>
-<summary> Week4 </summary>
-<div markdown="1">
-
-</div>
-</details>    
-
----  
-
-<details>
-<summary> Week5 </summary>
-<div markdown="1">  
- 
-</div>
-</details>
-
----  
 <details>  
 <summary> Collaborators </summary>
 <div markdown="1"> 
