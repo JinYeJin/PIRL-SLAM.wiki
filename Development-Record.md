@@ -23,6 +23,24 @@
   - 암튼 Pangolin 빌드 성공  
   - ORB SLAM 빌드하려고 했는데, 처음부터 다시 해야함. conda python 3.7로 했는데, opencv 3.2는 python 3.7에서 안됨. 개빡침
 
+### 1029 화요일 기록2 
+- 데이터셋 다운로드
+  - [KITTI](http://www.cvlibs.net/datasets/kitti/index.php) 데이터셋 다운로드
+    - [paper](http://ww.cvlibs.net/publications/Geiger2013IJRR.pdf)
+    - raw, depth 데이터셋 다운로드
+  - [NYU_DEPTH_V2](https://cs.nyu.edu/~silberman/datasets/nyu_depth_v2.html) 데이터셋 다운로드
+    - [paper](https://cs.nyu.edu/~silberman/papers/indoor_seg_support.pdf)
+  - [MEGADEPTH](http://www.cs.cornell.edu/projects/megadepth/) 데이터셋 다운로드
+    - [paper](https://arxiv.org/pdf/1804.00607.pdf)
+- [COLMAP](https://colmap.github.io/) 설치 마무리
+  - [paper](https://demuc.de/papers/schoenberger2016sfm.pdf)
+  - cmake시, PATH 관련 오류로(/home/(user)/anaconda3/lib) COLMAP 실행 시 오류
+  - ccmake로 폴더 PATH usr/lib/x86_64-linux-gnu/로 조정 후 설치 시 정상 작동
+- [GSLAM](https://github.com/zdzhaoyong/GSLAM) 설치
+  - [paper](https://arxiv.org/pdf/1902.07995.pdf)
+  - 정상 설치 후 테스트 완료, 추가로 KITTI 데이터셋을 이용하여 테스트 수행 예정
+
+
 </div>
 </details>
 
