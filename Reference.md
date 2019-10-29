@@ -2,6 +2,7 @@
 
 ### [ICCV 2019 Deep learning for Visual SLAM 2nd Workshop](http://www.visualslam.ai/)  
   - 조사 중
+  - 뭐하지
 ### [CVPR 2018 Deep Learning for Visual SLAM 1st Workshop](http://openaccess.thecvf.com/CVPR2018_workshops/CVPR2018_W9.py)  
   - [Mask-SLAM](http://openaccess.thecvf.com/content_cvpr_2018_workshops/papers/w9/Kaneko_Mask-SLAM_Robust_Feature-Based_CVPR_2018_paper.pdf)  
     - monocular vSLAM에 Semantic Segmentation을 적용하여 Feature points 뽑는 새로운 기법 제시.   
