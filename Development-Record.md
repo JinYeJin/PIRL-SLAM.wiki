@@ -27,9 +27,10 @@
 - 데이터셋 다운로드
   - [KITTI](http://www.cvlibs.net/datasets/kitti/index.php) 데이터셋 다운로드
     - [paper](http://ww.cvlibs.net/publications/Geiger2013IJRR.pdf)
-    - raw, depth 데이터셋 다운로드
+    - raw, odometry, depth 데이터셋 다운로드
   - [NYU_DEPTH_V2](https://cs.nyu.edu/~silberman/datasets/nyu_depth_v2.html) 데이터셋 다운로드
     - [paper](https://cs.nyu.edu/~silberman/papers/indoor_seg_support.pdf)
+  - [mono-dataset](https://vision.in.tum.de/data/datasets/mono-dataset)
   - [MEGADEPTH](http://www.cs.cornell.edu/projects/megadepth/) 데이터셋 다운로드
     - [paper](https://arxiv.org/pdf/1804.00607.pdf)
 - [COLMAP](https://colmap.github.io/) 설치 마무리
