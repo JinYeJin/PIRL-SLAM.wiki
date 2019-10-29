@@ -12,6 +12,7 @@
   - 현재 State of the art로 알려진 [ORB SLAM](https://github.com/raulmur/ORB_SLAM2) 사용해보기(준)  
   - [General SLAM Framework & Benchmark GSLAM](https://github.com/zdzhaoyong/GSLAM) 조사 및 사용해보기(민우)  
 - **ORB SLAM** 
+  - 우선 [Dataset](http://www.cvlibs.net/datasets/kitti/eval_odometry.php) 받아서 그 영상으로 돌려볼 예정. 65기가짜리 Color 영상 다운받음.  
   - [Github](https://github.com/raulmur/ORB_SLAM2)보고 따라하고 있는데, CMake로 [Pagolin](https://github.com/stevenlovegrove/Pangolin) 빌드 중 여러 문제 발생했지만 잘 해결함  
   - 첫시도 : 51% 에서 막힘(fatal error: Eigen/Core: No such file or directory) -> Eigen 패키지 설치로 해결  
   - 두번째 : 81%(Linking CXX executable VideoViewer) 에서 막힘( ...anaoncda3/envs/slam/lib/libpng16.so.16: undefined reference to 'inflateValidate@ZLIB_1.2.9') ->   
