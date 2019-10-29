@@ -20,9 +20,8 @@
     - `$ conda remove libpng` 하고   
 `$ sudo apt-get install libpng16-16` 하니까 됨.   
 아직도 CMake로 빌드할때 Conda 패키지랑 Global 패키지랑 어떻게 관리해야하는지 확신이 안서고 헷갈림..```  
-  - 암튼 빌드 성공  
-  
-    
+  - 암튼 Pangolin 빌드 성공  
+  - ORB SLAM 빌드하려고 했는데, 처음부터 다시 해야함. conda python 3.7로 했는데, opencv 3.2는 python 3.7에서 안됨. 개빡침
 
 </div>
 </details>
