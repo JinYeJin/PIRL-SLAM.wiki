@@ -1,7 +1,7 @@
 # Project DeepSLAM  
 
-# Weekly records(Week1~Week5)    
- 
+# Weekly records
+
 <details>
 <summary> Week1 </summary>
 <div markdown="1">   
