@@ -6,7 +6,7 @@
 <summary> Week1 </summary>
 <div markdown="1">   
 
-### 1029 화요일 기록  
+### 1030 수요일 기록  
 - 우선 연구보다는 SLAM을 직접 구현해보는 것으로 결정.  
   - 비싼 장비 말고, Monocular 카메라(폰카메라)로 영상 찍어서 그 영상을 기반으로 맵핑시켜보기  
   - 현재 State of the art로 알려진 [ORB SLAM](https://github.com/raulmur/ORB_SLAM2) 사용해보기(준)  
@@ -23,7 +23,7 @@
   - 암튼 Pangolin 빌드 성공  
   - ORB SLAM 빌드하려고 했는데, 처음부터 다시 해야함. conda python 3.7로 했는데, opencv 3.2는 python 3.7에서 안됨. 개빡침
 
-### 1029 화요일 기록2 
+### 1030 수요일 기록2 
 - 데이터셋 다운로드
   - [KITTI](http://www.cvlibs.net/datasets/kitti/index.php) 데이터셋 다운로드
     - [paper](http://ww.cvlibs.net/publications/Geiger2013IJRR.pdf)
@@ -40,6 +40,17 @@
 - [GSLAM](https://github.com/zdzhaoyong/GSLAM) 설치
   - [paper](https://arxiv.org/pdf/1902.07995.pdf)
   - 정상 설치 후 테스트 완료, 추가로 KITTI 데이터셋을 이용하여 테스트 수행 예정
+
+### 1031 목요일 기록  
+  - ORB SLAM 세팅 완료 및 Example 수행(KITTI, TUM Dataset 테스트 해본 결과 잘 됨)
+  - KITTI는 Monocular Data라서 따로 전처리 할 게 없었는데, TUM은 RGB-D Data라서 전처리 코드로 뭔가 추가 데이터를 만들어야 했음.
+(associate.py로 association.txt 파일 생성 해야 됨)  
+
+### Todo  
+  - ORB SLAM Paper 읽어보고 원리 및 내용 파악  
+  - calib.txt, time.txt 같은 데이터 이해  
+  - 짐벌 오면 받아서 정통연 촬영해보고 돌려보기  
+  - 김동주박사님 Comment : 근데 짐벌로 돌려서 하면 너무 영상퀄리티가 좋은데 일반사용자들은 짐벌없이 촬영할건데, 그 두개 비교했으면 좋겠다. 
 
 
 </div>
