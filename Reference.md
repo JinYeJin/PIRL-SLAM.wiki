@@ -2,9 +2,15 @@
 ### DEVIEW 2019 발표 슬라이드(뜨끈뜨끈)  
   - [NAVER LABS EUROPE 발표자료](https://deview.kr/data/deview/2019/presentation/[133]Deview2019_Martin_Humenberger_small.pdf?fbclid=IwAR0Fjyhr2_hIExz26--wvgm1V6bzwgNtCPRzN9WP65OQcg2etKRxoPml6_U)  
   - [NAVER LABS HD Map 제작 발표자료](https://deview.kr/data/deview/2019/presentation/[134]Urban%20HD%20Mapping%20for%20On-Road%20Intelligence_fn3_REV.pdf)  
+
+### Youtube 자료  
+  - [프라이부르크 대학교 SLAM 강의](https://www.youtube.com/playlist?list=PLgnQpQtFTOGQrZ4O5QzbIHgl3b1JHimN_)  
+  - [SLAM KR 오프라인 세미나, 미래의 SLAM-신동원](https://www.youtube.com/watch?v=2-slS1WO89w)  
+  - [딥 슬램 동향-홍정모](https://www.youtube.com/watch?v=_N7ClqAb_ek)  
+
 ### [ICCV 2019 Deep learning for Visual SLAM 2nd Workshop](http://www.visualslam.ai/)  
-  - 조사 중
-  - 뭐하지
+  - 조사 중  
+
 ### [CVPR 2018 Deep Learning for Visual SLAM 1st Workshop](http://openaccess.thecvf.com/CVPR2018_workshops/CVPR2018_W9.py)  
   - [Mask-SLAM](http://openaccess.thecvf.com/content_cvpr_2018_workshops/papers/w9/Kaneko_Mask-SLAM_Robust_Feature-Based_CVPR_2018_paper.pdf)  
     - monocular vSLAM에 Semantic Segmentation을 적용하여 Feature points 뽑는 새로운 기법 제시.   
