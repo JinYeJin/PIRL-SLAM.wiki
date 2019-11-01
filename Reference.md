@@ -5,7 +5,8 @@
 
 ### Youtube 자료  
   - [프라이부르크 대학교 SLAM 강의](https://www.youtube.com/playlist?list=PLgnQpQtFTOGQrZ4O5QzbIHgl3b1JHimN_)  
-  - [SLAM KR 오프라인 세미나, 미래의 SLAM-신동원](https://www.youtube.com/watch?v=2-slS1WO89w)  
+  - [SLAM KR 오프라인 세미나, 미래의 SLAM-신동원](https://www.youtube.com/watch?v=2-slS1WO89w)
+    - [Slide](https://drive.google.com/file/d/1Vi2gHL8lzAPKY_dJHNuctCxZBSBy67_h/view)  
   - [딥 슬램 동향-홍정모](https://www.youtube.com/watch?v=_N7ClqAb_ek)  
 
 ### [ICCV 2019 Deep learning for Visual SLAM 2nd Workshop](http://www.visualslam.ai/)  
