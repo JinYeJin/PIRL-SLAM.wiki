@@ -56,15 +56,30 @@
 </div>
 </details>
 
+
+<details>
+<summary> Week2 </summary>
+<div markdown="1">   
+
+### 1105 화요일 기록  
+  - 짐벌 도착  
+  #### Todo  
+    - ORB SLAM Paper 읽어보고 원리 및 내용 파악  
+    - calib.txt, time.txt 같은 데이터 이해  
+    - 짐벌로 영상 촬영 후 ORB SLAM 돌려봐야함  
+
+</div>
+</details>
+
 <details>  
 <summary> Collaborators </summary>
 <div markdown="1"> 
    
-- 김 준    
-
 - 임민우  
 
 - 진예진    
 
 </div>
 </details>  
+
+- 김 준    
