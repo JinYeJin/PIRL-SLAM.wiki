@@ -1,4 +1,5 @@
 # 참고한 자료 및 논문 Link & Summary 해놓아요~  
+### [SLAM/TAM/VO 기초 개념 간단 요약](https://blog.naver.com/loiu870422/220674700202)  
 ### DEVIEW 2019 발표 슬라이드(뜨끈뜨끈)  
   - [NAVER LABS EUROPE 발표자료](https://deview.kr/data/deview/2019/presentation/[133]Deview2019_Martin_Humenberger_small.pdf?fbclid=IwAR0Fjyhr2_hIExz26--wvgm1V6bzwgNtCPRzN9WP65OQcg2etKRxoPml6_U)  
   - [NAVER LABS HD Map 제작 발표자료](https://deview.kr/data/deview/2019/presentation/[134]Urban%20HD%20Mapping%20for%20On-Road%20Intelligence_fn3_REV.pdf)  
