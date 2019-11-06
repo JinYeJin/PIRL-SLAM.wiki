@@ -61,12 +61,21 @@
 <summary> Week2 </summary>
 <div markdown="1">   
 
-### 1105 화요일 기록  
+#### 1105 화요일    
   - 짐벌 도착  
-  #### Todo  
+  - **Todo**  
     - ORB SLAM Paper 읽어보고 원리 및 내용 파악  
     - calib.txt, time.txt 같은 데이터 이해  
     - 짐벌로 영상 촬영 후 ORB SLAM 돌려봐야함  
+
+#### 1106 수요일  
+  - 정의한 연구원님에게 정보통신연구소 평면도 자료 받음. 나중에 결과물 비교할 때 쓰면 좋을 듯?  
+  - **Todo**  
+    - [ORB SLAM (2말고 1) Github](https://github.com/raulmur/ORB_SLAM)보면서 환경세팅하기  
+    - 논문이랑 깃헙보면서 calib.txt, time.txt 같은 데이터 이해  
+    - [SLAM KR Online Study](https://www.youtube.com/playlist?list=PLubUquiqNQdOTNocmWCSWk9ZaWhV7ubCD) 자료 공부  
+      - SLAM 배경지식이 딸려서 논문이 잘 안읽힘...  
+    - CNN, RNN 같은 딥러닝 적용한 SLAM 논문도 몇개 찾아 놓긴 했음(위 SLAM KR 유투브에 오프라인 세미나 영상에 잘 소개해줌). 대부분 기존 SLAM에 성능 개선 목적으로 딥러닝 추가 한것으로 보이는데, 우선 기존 SLAM을 좀 이해해야 이런 논문도 읽히기 때문에 기존 SLAM에 대한 이해가 우선  
 
 </div>
 </details>
