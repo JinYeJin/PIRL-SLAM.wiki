@@ -22,6 +22,8 @@
 아직도 CMake로 빌드할때 Conda 패키지랑 Global 패키지랑 어떻게 관리해야하는지 확신이 안서고 헷갈림..```  
   - 암튼 Pangolin 빌드 성공  
   - ORB SLAM 빌드하려고 했는데, 처음부터 다시 해야함. conda python 3.7로 했는데, opencv 3.2는 python 3.7에서 안됨. 개빡침
+  - error: usleep is not declared in this scope => [Link](https://github.com/raulmur/ORB_SLAM2/issues/337) As a result, you should add `#include <unistd.h>` in `ORB_SLAM/include/System.h`file.
+
 
 ### 1030 수요일 기록2 
 - 데이터셋 다운로드
