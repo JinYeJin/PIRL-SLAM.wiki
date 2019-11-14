@@ -90,10 +90,18 @@
     - 연구실 동영상 촬영 후, 프레임 별 이미지 및 타임스탬프 생성
       - 실시간 동영상 촬영이 아니라 코너 생성을 위해 충분한 촬영 시간을 측정하기가 어려움 --> ROS를 이용한 실시간 촬영 고려
     - SLAM 데이터 생성
-      - Corner를 자주 놓치는 현상 발생, orbslam 실행 알고리즘 분석 필요
-  - orbslam을 기반으로 딥러닝 적용할 방안 연구
+      - Corner를 자주 놓치는 현상 발생, ORB Slam 실행 알고리즘 분석 필요
+  - ORB Slam을 기반으로 딥러닝 적용할 방안 연구
 </div>
 </details>
+
+<details>
+<summary> Week2 </summary>
+<div markdown="1">
+
+#### 1114 목요일
+
+</details >
 
 <details>  
 <summary> Collaborators </summary>
