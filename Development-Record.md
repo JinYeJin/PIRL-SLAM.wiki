@@ -86,7 +86,8 @@
   - ORB Feature 개념 이해 후 ORB SLAM 및 기타 Monocular SLAM 비교를 위한 GSLAM 작동 시도 --> 실패
   - 각종 컴파일 수정 후 실행 --> 안됨
   - 방향을 변경해서 ORB SLAM만 작동시켜서 연구실 모형 작동 시도
-    - Calibration 수행을 위한 [Camera calibration](https://darkpgmr.tistory.com/32) 개념 공부 및 [python 코드](https://medium.com/@j.zijlmans/orb-slam-2052515bd84c) 실행
+    - Calibration 수행을 위한 [Camera calibration](https://darkpgmr.tistory.com/32) 개념 공부
+    - Calibraction 후 데이터셋이 아닌 동영상 파일을 어떻게 실행시기는 지 설명되어있는 홈페이지 따라서 실행 [python 코드 및 과정 홈페이지](https://medium.com/@j.zijlmans/orb-slam-2052515bd84c) 실행
     - 연구실 동영상 촬영 후, 프레임 별 이미지 및 타임스탬프 생성
       - 실시간 동영상 촬영이 아니라 코너 생성을 위해 충분한 촬영 시간을 측정하기가 어려움 --> ROS를 이용한 실시간 촬영 고려
     - SLAM 데이터 생성
