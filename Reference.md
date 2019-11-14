@@ -1,14 +1,13 @@
 **참고한 자료 및 논문 Link & Summary 정리하기**
 
-# 사전 공부자료
-## Video
+# Video
 - [SLAM KR Study 강추강추](https://www.youtube.com/playlist?list=PLubUquiqNQdOTNocmWCSWk9ZaWhV7ubCD)
     - 현재 SLAM, 미래 SLAM 등 정리 잘 해놓음 정주행 예정  
 - [딥 슬램 동향-홍정모](https://www.youtube.com/watch?v=_N7ClqAb_ek)  
 - [프라이부르크 대학교 SLAM 강의](https://www.youtube.com/playlist?list=PLgnQpQtFTOGQrZ4O5QzbIHgl3b1JHimN_)  
     - 독일영어라서 듣기 어렵고 내용도 어려움  
 
-## Book
+# Book
 - [SLAM KR - 입문 Visual SLAM 책 번역자료](https://www.facebook.com/groups/slamkr/learning_content/?filter=242316043076666)
 - [Naver Labs Europe](https://europe.naverlabs.com/publications/)  
     - SLAM 관련 된 것만 조사할 예정  
