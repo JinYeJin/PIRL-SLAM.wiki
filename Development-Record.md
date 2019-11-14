@@ -96,7 +96,7 @@
 </details>
 
 <details>
-<summary> Week2 </summary>
+<summary> Week3 </summary>
 <div markdown="1">
 
 #### 1114 목요일
