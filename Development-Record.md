@@ -101,6 +101,11 @@
 <div markdown="1">
 
 #### 1114 목요일
+- 정보통신연구소 2층 전체 map 구성해봄
+
+#### 1115 금요일
+- SLAM에 딥러닝 적용 방안 생각
+- 생각한 것과 같은 내용의 논문 ICCV 2019에 올라와 있음, [SLAMANTIC](http://openaccess.thecvf.com/content_ICCVW_2019/papers/DL4VSLAM/Schorghuber_SLAMANTIC_-_Leveraging_Semantics_to_Improve_VSLAM_in_Dynamic_Environments_ICCVW_2019_paper.pdf)
 
 </div>
 </details>
