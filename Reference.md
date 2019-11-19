@@ -34,7 +34,8 @@
     - SLAM Dataset 구축해놓은 사이트  
 
 - [뮌헨 대학교 SLAM 자료](https://vision.in.tum.de/research/vslam/dvso)
-
+### Blog  
+  - [IROS2019 SLAM 관련 내용 정리](http://jinyongjeong.github.io/2019/11/07/IROS2019_SLAM_list/)
 # Papers
 - [ICCV 2019 Deep learning for Visual SLAM 2nd Workshop](http://www.visualslam.ai/)  
 - [CVPR 2018 Deep Learning for Visual SLAM 1st Workshop](http://openaccess.thecvf.com/CVPR2018_workshops/CVPR2018_W9.py)  
